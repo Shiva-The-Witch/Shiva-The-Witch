@@ -39,7 +39,7 @@ The certification covers GraphRAG, knowledge graphs, vector search, data modelli
 
 ### [AI Foundation Microcredential (AIFM)](https://my.certiprof.com/open-test/verify?id=900003963)
 
-**CertiProf · 13 December 2026 – 13 December 2027**
+**CertiProf · 13 December 2026 – 13 December 2027 · Score: 100%**
 
 Certificate ID: 900003963
 
