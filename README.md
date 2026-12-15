@@ -43,6 +43,12 @@ The certification covers GraphRAG, knowledge graphs, vector search, data modelli
 
 Certificate ID: 900003963
 
+### Python Programming
+
+**Ati Pazhohesh Amirkabir Company · June 2021**
+
+Completed a 48-hour Python programming course in Tehran. Certificate ID: PB1400-323
+
 ---
 
 ## 🌐 Find Me
