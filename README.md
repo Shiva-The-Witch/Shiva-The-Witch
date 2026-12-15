@@ -31,7 +31,7 @@ When I’m not writing, I’m usually designing websites, solving problems, or t
 
 ## 🎓 Certifications
 
-### [Neo4j & Generative AI Certification](https://www.linkedin.com/feed/update/urn:li:share:7537956221471903744/)
+### [Neo4j & Generative AI Certification](https://graphacademy.neo4j.com/c/bf8bda31-d779-4944-a93d-68f63afa0cc6/)
 
 **Neo4j GraphAcademy · December 2026 · Score: 92%**
 
