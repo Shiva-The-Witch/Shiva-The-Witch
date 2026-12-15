@@ -37,6 +37,12 @@ When I’m not writing, I’m usually designing websites, solving problems, or t
 
 The certification covers GraphRAG, knowledge graphs, vector search, data modelling, Cypher, and MCP integration. I’m looking forward to applying these skills to my AI development and automation projects.
 
+### [AI Foundation Microcredential (AIFM)](https://my.certiprof.com/open-test/verify?id=900003963)
+
+**CertiProf · 13 December 2026 – 13 December 2027**
+
+Certificate ID: 900003963
+
 ---
 
 ## 🌐 Find Me
