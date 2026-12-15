@@ -29,6 +29,16 @@ When I’m not writing, I’m usually designing websites, solving problems, or t
 
 **WordPress • HTML • CSS • JavaScript • PHP • Python • FastAPI • SQLite • Git • GitHub**
 
+## 🎓 Certifications
+
+### [Neo4j & Generative AI Certification](https://www.linkedin.com/feed/update/urn:li:share:7537956221471903744/)
+
+**Neo4j GraphAcademy · December 2026 · Score: 92%**
+
+The certification covers GraphRAG, knowledge graphs, vector search, data modelling, Cypher, and MCP integration. I’m looking forward to applying these skills to my AI development and automation projects.
+
+---
+
 ## 🌐 Find Me
 
 - **Portfolio:** [shivathewitch.ir](https://shivathewitch.ir)
